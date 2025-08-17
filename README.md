@@ -29,7 +29,7 @@ This project consists of two main components:
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/SahiL911999/Chatbot-with-Memory-Streaming-Functionality-Streamlit-UI.git
    cd Chatbot_Streaming_Functionality
    ```
 
